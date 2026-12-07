@@ -37,13 +37,19 @@ Ask only what would change the promise:
 
 - **Scope**: what is in, and what is explicitly out.
 - **Who it is for**: which user, in which situation.
-- **What success looks like**: the observation that would settle it, and where.
+- **What success looks like**: the check that would settle it: what to run or
+  look at, each thing that must be seen there, and what must be refused.
 
 Do not ask how to build it. Ask one or two questions at a time with your best
 guess attached, so a "yes" is a full answer. Stop as soon as you can write both
 halves. A specific request may need no questions.
 
 ## 4. Get the promise approved
+
+Before you show the done_when, test it twice. Could another agent run it and
+reach the same yes or no as you, with no judgement call? Could work that does
+nothing, or a check that accepts anything, still pass it? Fix it until the
+answers are yes and no.
 
 Write both halves with `save_slice(spec=…, done_when=…)`. The stage reads
 `needs_approval`, which is the truth: written, not agreed. Then show both in the

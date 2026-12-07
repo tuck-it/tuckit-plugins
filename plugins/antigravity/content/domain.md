@@ -92,8 +92,14 @@ everything you write here.
   semicolon. At most 60 characters; the server refuses longer ones from agents.
 - **Spec**: two to five short sentences for a teammate who never saw your
   conversation. Why it matters first, then what is in and what is out. No how.
-- **done_when**: one observation, what someone would see and where, that could
-  turn out false.
+- **done_when**: a check that decides, with no judgement call, whether the work
+  is done. Say where to look or what to run, and list each thing that must be
+  seen there, so the builder's agent and anyone after it reach the same yes or
+  no. A command plus a numbered list of the checks it must contain and pass is
+  a good shape. Include a case that must be refused or fail, so work that does
+  nothing cannot pass. A vague word (fast, clean, robust) needs a number. It is
+  still for people: plain words, because the designer approves it from the
+  board.
 - **Capture**: what you saw and where, and what you expected instead.
 - **Notes and decisions**: short sentences. Lead with the point. Spell out
   anything only you would know.
@@ -106,6 +112,7 @@ everything you write here.
 | `query_slices icontains path skips NFC normalization for CJK` | `Search misses Korean words` |
 | spec: `Refactor the token refresh path to use the shared retry helper and add backoff.` | spec: `People get logged out mid-task when their session expires. They should stay signed in while they are active. Out of scope: changing how long a session lasts.` |
 | done_when: `tests pass` | done_when: `An expired token gets HTTP 401, not an error inside a 200, and the client signs in again without a prompt.` |
+| done_when: `The validator works and handles bad input well.` | done_when: `pytest -q in validator/ has these checks and they all pass: 1. the five example files are accepted; 2. a file with a duplicate ID is refused, naming the ID; 3. a link to a missing ID is refused, naming the ID.` |
 
 ## Asking a person something
 

@@ -65,7 +65,8 @@ teammate's review still happens.
 ## 5. Meet the done_when and write down what you saw
 
 Do what the done_when describes, on the surface it names, on the code that will
-land. Then `record_verification(slice_id, evidence)`, only if every part of it
+land, and go through it item by item: each check it lists has to exist and
+pass. Then `record_verification(slice_id, evidence)`, only if every part of it
 was observed. If part cannot be met yet, record nothing: `add_note` what was and
 was not met, and tell the person who approved the promise.
 
